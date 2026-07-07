@@ -1,0 +1,616 @@
+/* css/style.css */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    height:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-container{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-top: 100px;
+}
+
+.login-box{
+    width:400px;
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+.login-box h2{
+    text-align:center;
+    margin-bottom:10px;
+    color:#2c3e50;
+}
+
+.subtitle{
+    text-align:center;
+    color:gray;
+    margin-bottom:30px;
+}
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+    color:#333;
+}
+
+.input-group input{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.input-group input:focus{
+    border-color:#3498db;
+    outline:none;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#3498db;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2980b9;
+}
+
+.error{
+    color:red;
+    text-align:center;
+    margin-top:15px;
+}
+/* NEWS FORM */
+
+
+
+
+
+/* --- Container & Box --- */
+.news-container {
+    width: 50%;
+    max-width: 500px;
+}
+
+.news-box {
+    position: relative;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+.news-box a[aria-label="Close"] {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    
+    /* Look and Feel */
+    font-size: 35px;
+    font-weight: bold;
+    color: #999;
+    text-decoration: none;
+    line-height: 1;
+    
+    /* Smooth Transition */
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.news-box a[aria-label="Close"]:hover {
+    color: #ff4d4d; /* Changes to red on hover */
+    transform: scale(1.5); /* Slight grow effect */
+}
+
+.newstitle {
+    padding-left: 70px;
+    color: #584de7;
+    font-size: 28px;
+    margin-top: 18px;
+    margin-bottom: 20px;
+}
+
+
+/* --- Form Layout --- */
+.form-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 8px;
+}
+
+.full {
+    flex: 1 1 100%;
+}
+
+.half {
+    flex: 1 1 calc(50% - 10px);
+}
+
+/* --- Labels & Inputs --- */
+label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="file"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 15px;
+    background: #fafafa;
+    transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #4a90e2;
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* --- File Input Styling --- */
+input[type="file"] {
+    padding: 8px;
+    background: #f8f9fa;
+    border: 1px dashed #ccc;
+    cursor: pointer;
+}
+
+/* --- Button --- */
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #357abd;
+}
+
+button:active {
+    transform: scale(0.99);
+}
+
+/* --- Success/Error Messages --- */
+.success {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #d4edda;
+    color: #155724;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 500;
+    border: 1px solid #c3e6cb;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 600px) {
+    .half {
+        flex: 1 1 100%;
+    }
+    
+    .news-box {
+        padding: 20px;
+    }
+}
+/*publicnewsportal*/
+
+
+/* PUBLIC PAGE */
+
+/* ── Google Fonts ── */
+/* @import url('https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Source+Sans+3:wght@400;500;600&display=swap'); */
+
+/* ── Reset & Base ── */
+/* *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } */
+
+/* ── RESET & BASE ── */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e8f0f5;
+    color: #333;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+.site-header {
+    background: #fff;
+    border-bottom: 1px solid #d0dce5;
+    margin: -25px -20px 0 -20px;
+    padding: 0 20px;
+}
+
+.header-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 12px 0;
+    display: flex;
+    align-items: center;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.header-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.header-title {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+.header-title-bold {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a5276;
+    letter-spacing: -0.3px;
+}
+
+.header-title-light {
+    font-size: 26px;
+    font-weight: 300;
+    color: #5a6c7d;
+}
+/* ── CONTAINER ── */
+.public-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 25px 20px;
+}
+
+/* ── PAGE LAYOUT (3 columns: left sidebar | main | right sidebar) ── */
+.page-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr 260px;
+    gap: 25px;
+    align-items: start;
+}
+
+/* ── LEFT SIDEBAR ── */
+.sidebar {
+    position: sticky;
+    top: 25px;
+}
+
+.sidebar-search {
+    margin-bottom: 25px;
+}
+
+.sidebar-search input[type="text"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #d0dce5;
+    border-radius: 6px;
+    background: #fff;
+    font-size: 14px;
+    color: #555;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.sidebar-search input[type="text"]:focus {
+    border-color: #7a95aa;
+}
+
+.sidebar h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+}
+
+.category-list li {
+    margin-bottom: 2px;
+}
+
+.category-list a {
+    display: block;
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #4a5568;
+    transition: all 0.2s;
+}
+
+.category-list a:hover {
+    background: rgba(122, 149, 170, 0.1);
+    color: #2c3e50;
+}
+
+.category-list a.active {
+    background: rgba(122, 149, 170, 0.15);
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* ── MAIN CONTENT ── */
+.main-content {
+    min-width: 0;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 18px;
+}
+
+/* News Grid */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+/* News Card */
+.news-card {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.news-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-img-placeholder {
+    width: 100%;
+    height: 160px;
+    background: #d5d5d5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    font-size: 28px;
+    font-weight: 300;
+}
+
+.card-body {
+    padding: 14px 16px;
+}
+
+.card-body h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #2c3e50;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.card-body p {
+    font-size: 13px;
+    color: #6b7c8a;
+    line-height: 1.5;
+    margin-bottom: 14px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-date {
+    font-size: 12px;
+    color: #7a95aa;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.cal-icon {
+    font-size: 13px;
+}
+
+.read-more {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1a5276;
+    transition: color 0.2s;
+}
+
+.read-more:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+/* ── PAGINATION ── */
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+
+.page-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    height: 32px;
+    padding: 0 10px;
+    border-radius: 6px;
+    background: #fff;
+    border: 1px solid #d0dce5;
+    font-size: 13px;
+    font-weight: 500;
+    color: #4a5568;
+    transition: all 0.2s;
+}
+
+.page-btn:hover {
+    background: #f0f4f8;
+    border-color: #7a95aa;
+}
+
+.page-btn.active {
+    background: #2c3e50;
+    color: #fff;
+    border-color: #2c3e50;
+}
+
+.page-btn.disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.page-dots {
+    font-size: 13px;
+    color: #7a95aa;
+    padding: 0 4px;
+}
+
+.pagination-info {
+    text-align: center;
+    font-size: 12px;
+    color: #7a95aa;
+    margin-bottom: 20px;
+}
+
+/* ── RIGHT SIDEBAR ── */
+.right-sidebar {
+    position: sticky;
+    top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Right Sidebar Card */
+.right-sidebar-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 18px 16px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.right-sidebar-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 14px;
+}
+
+/* Admin Quick Links */
+.quick-links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.quick-link-btn {
+    display: block;
+    padding: 10px 14px;
+    background: #fdf2e3;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #5a4a3a;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+}
+
+.quick-link-btn:hover {
+    background: #fae8cc;
+    border-color: #e8d5b5;
+    transform: translateX(3px);
+}
+
+.quick-link-text {
+    display: block;
+}
+
+/* Upcoming Events */
+
+/* ── RESPONSIVE ── */
+
+
